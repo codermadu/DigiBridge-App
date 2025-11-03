@@ -1,0 +1,16 @@
+# Python and Environment
+venv/
+.venv/
+__pycache__/
+*.pyc
+
+# IDE/Editor Files
+.vscode/
+.idea/
+.DS_Store
+
+# Application Specific Files
+*.bin
+*.log
+.streamlit/
+data_output/
